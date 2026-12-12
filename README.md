@@ -42,7 +42,7 @@ OFW-SYS：机身正版系统（Hekate的Fss0引导，强制只能进真实系统
 
 4.极限超频插件Switch-OC-Suite和普通超频区别是多了hoc.kip这个文件（每次系统更新，kip也要适配）和在hekate_ipl.ini中加一条指令kip1=atmosphere/kips/*。覆盖这2个文件就可变成极限超频，再加上boot2.flag零文件就变成系统自动启动极限超频插件。非续航型号不必超频，其它型号可以玩玩普通超频，玩极限超频去专门提供教程的网站学习，极限超频弄坏系统或硬件一律归于个人行为。
 
-![Banner]([img/banner.png](https://github.com/zghenhen/Atmosphere-AIO/blob/master/Hekate_ipl.jpg?raw=true)?raw=true)
+![Banner](https://github.com/zghenhen/Atmosphere-AIO/blob/master/Hekate_ipl.jpg?raw=true)
 =====
 
 ![License](https://img.shields.io/badge/License-GPLv2-blue.svg)
