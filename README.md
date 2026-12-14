@@ -1,4 +1,4 @@
-# 大气层1.12.3整合包V1带特斯拉和极限超频（2026.12.12更新）
+# 大气层1.12.3整合包V2带特斯拉和极限超频（2026.12.14更新）
 
 大气层1.12.3最高支持23.5.0系统，向下兼容支持22.x、19.x等低版本系统，注意sys-patch插件可能并不支持1.0等老旧的SW系统。
 
@@ -8,9 +8,7 @@ https://github.com/zghenhen/Atmosphere-AIO/releases
 
 https://codeberg.org/zghenhen/Atmosphere-AIO/releases
 
-2026.12.12更新大气层1.12.3整合包V1，更新官方大气层atmosphere-1.12.3-master-48d32d177，调整hekate启动大气层的引导顺序（同步调整极限超频的hekate_ipl.ini设置），增加fusee.bin自动选择引导，更新sphaira.nro-1.1.3中文，DBI.nro-921汉化版小更新。
-
-Hekate6.5.5不支持虚拟系统23.6.0，只能使用fusee.bin引导进虚拟系统23.6.0，但是真实系统23.6.0可进。极限超频HOC未更新hoc.kip不支持大气层1.12.3，重命名atmosphere/kips文件夹名消除黑屏问题，当普通超频插件使用。
+2026.12.14更新大气层1.12.3整合包V2，更新官方大气层atmosphere-1.12.3-master-5a18bc2f0，hekate_ctcaer_6.5.6_Nyx_1.9.5，更新极限超频Horizon-OC-2.6.2中文支持23.6.0系统。
 
 【使用说明】
 
