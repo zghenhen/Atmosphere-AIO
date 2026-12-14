@@ -18,6 +18,8 @@ https://github.com/laila509/hekate_ipl/releases/tag/v6.0.3
 
 我是根据莱莱的大气层整合包作为底包，调整hekate启动大气层的引导顺序，精简些NRO插件，默认开机启动Tesla，极限超频和syspatch，相册改sphaira。大气层真实系统可正常联机，因syspatch所以升级正版系统要切换到机身正版系统，大气层虚拟系统做了序列号和host双防。
 
+ATM-Auto：大气层自动选择（原版FUSEE引导，自动选择有虚拟进虚拟，无虚拟进真实，可以用插件软件）
+
 ATM-EMU：大气层-虚拟系统（Hekate的Fss0引导，强制只能进虚拟系统，可以用插件软件）
 
 ATM-SYS：大气层-真实系统（Hekate的Fss0引导，强制只能进真实系统，可以用插件软件）
